@@ -1,0 +1,97 @@
+.card {
+  padding: 1.5rem;
+  transition: var(--transition);
+  border-left: 4px solid transparent;
+}
+
+.card:hover {
+  background: var(--card-hover-bg);
+  transform: translateX(5px);
+  border-left-color: var(--accent-primary);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.weekTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.focusArea {
+  font-size: 1rem;
+  color: var(--accent-primary);
+  font-weight: 500;
+  background: rgba(59, 130, 246, 0.1);
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+}
+
+.description {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+}
+
+.topicsList {
+  list-style: none;
+  margin-bottom: 1.5rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.topicItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  color: var(--text-primary);
+}
+
+.topicIcon {
+  color: var(--accent-secondary);
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+}
+
+.resourcesSection {
+  border-top: 1px solid var(--glass-border);
+  padding-top: 1rem;
+}
+
+.resourcesTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.resourceLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.resourceLink {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent-primary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: var(--transition);
+  padding: 0.5rem;
+  border-radius: 8px;
+}
+
+.resourceLink:hover {
+  background: rgba(59, 130, 246, 0.1);
+  color: #fff;
+}
